@@ -2,6 +2,14 @@ apiVersion: v1
 entries:
   k8s-firewall:
   - apiVersion: v2
+    created: "2026-12-15T09:50:02.453792918Z"
+    description: A Helm chart for Kubernetes Firewall
+    digest: d82fa3798479678cf4612ff17279605e758481969936af43f84761563d3d2d18
+    name: k8s-firewall
+    urls:
+    - https://github.com/AviatrixSystems/k8s-firewall-charts/releases/download/k8s-firewall-10.2.0/k8s-firewall-10.2.0.tgz
+    version: 10.2.0
+  - apiVersion: v2
     created: "2026-09-18T08:10:53.302288859Z"
     description: A Helm chart for Kubernetes Firewall
     digest: e21fb89e814621cb9e8ab8767fb21959f9de22d33369de0d286a0b719bf19fb7
@@ -33,4 +41,4 @@ entries:
     urls:
     - https://github.com/AviatrixSystems/k8s-firewall-charts/releases/download/k8s-firewall-8.2.0/k8s-firewall-8.2.0.tgz
     version: 8.2.0
-generated: "2026-09-18T08:10:53.302312283Z"
+generated: "2026-12-15T09:50:02.453809429Z"
